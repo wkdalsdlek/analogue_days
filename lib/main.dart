@@ -634,7 +634,7 @@ class DetoxScreen extends StatefulWidget {
 
 class _DetoxScreenState extends State<DetoxScreen> {
   // 실제 API 키 입력 완료!
-  static const String _apiKey = 'AIzaSyD88NhIzhW82-h9XoceXPj8AghaUhkPJHo';
+  static const String _apiKey = 'apikey';
 
   final TextEditingController _journalController = TextEditingController();
   final List<String> _records = [];
